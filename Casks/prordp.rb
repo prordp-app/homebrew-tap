@@ -1,6 +1,6 @@
 cask "prordp" do
-  version "1.0.1"
-  sha256 "43f67aa6afe5ca40eda62c3c764f5f002f83b2dfc9bcfcd33ad1db5e4998030b"
+  version "1.1.0"
+  sha256 "79145ec5ff76b66a9c8c555ccf6051a4debe0f83ab6262acb9a3f61dad6ed4e5"
 
   url "https://github.com/prordp-app/release/releases/download/v#{version}/ProRDP-#{version}.dmg"
   name "ProRDP"
